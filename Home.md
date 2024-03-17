@@ -54,6 +54,8 @@ Welcome to the 7376212AD166 wiki!
 ![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/70f58538-08d7-42ef-b701-66d18fafa688)
 
 -- docker tag 7376212ad166 murshitha/golang
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/bd7a19ee-50ea-410b-8929-ab22d553f964)
+
 -- pusing into docker "docker push murshitha/golang"
 
 11) Push into git
