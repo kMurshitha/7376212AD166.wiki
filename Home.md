@@ -10,7 +10,11 @@ Welcome to the 7376212AD166 wiki!
 5) Added extensions in vs code
 
 6)Created a hello world program using go
-7)Created a sample rest api 
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/a916364b-fb21-4546-b32f-7ce10b238b95)
+
+7)Created a repo named as http-server
+8)Created a file named main.go
+9)Created a sample rest api in main.go
 -- if input = hello output= helloworld
 ![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/e4ab18fa-9ab8-4852-bf0f-cb71825f5311)
 
