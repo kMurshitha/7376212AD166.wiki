@@ -8,3 +8,20 @@ Welcome to the 7376212AD166 wiki!
 
 4) Downloaded and installed Docker Desktop
 5) Added extensions in vs code
+
+6)Created a hello world program using go
+7)Created a sample rest api 
+-- if input = hello output= helloworld
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/e4ab18fa-9ab8-4852-bf0f-cb71825f5311)
+
+-- if input = name output=Ms.Murshitha
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/1e864fc1-3744-4bf9-9f20-1d7800def1af)
+
+-- if input = regnumber output=7376212AD166
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/cf04bad8-a1be-4844-aa92-3bf5941b9863)
+
+-- if input = department output=AI&DS
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/4e5bb180-9576-4ed7-8322-692fed3beb31)
+
+-- if input = color output=purple
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/d6b7ee09-928e-4d1e-8e63-8557aad4dce4)
