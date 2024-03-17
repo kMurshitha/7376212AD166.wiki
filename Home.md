@@ -29,3 +29,20 @@ Welcome to the 7376212AD166 wiki!
 
 -- if input = color output=purple
 ![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/d6b7ee09-928e-4d1e-8e63-8557aad4dce4)
+
+10) Creating a docker image
+-- Install docker and sign in
+-- check version
+-- Checking docker images. "docker image"
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/de3a096f-bd21-4774-9291-c75e082c8799)
+-- building docker image "docker build -t 7376212ad166 ."
+
+-- the size it too big. so make it old and create new docker with necessary information
+-- docker build -t 7376212ad166 .
+
+-- size comparision "docker images"
+-- Login to docker. i already signed in so it shows login successful
+-- Creating multistage "docker tag 7376212ad166-multistas murshitha/golang"
+-- docker tag 7376212ad166 murshitha/golang
+-- pusing into docker "docker push murshitha/golang"
+
