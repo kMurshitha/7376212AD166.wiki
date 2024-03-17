@@ -56,3 +56,11 @@ Welcome to the 7376212AD166 wiki!
 -- docker tag 7376212ad166 murshitha/golang
 -- pusing into docker "docker push murshitha/golang"
 
+11) Push into git
+-- init git
+-- git branch
+-- changing into main
+-- git add .
+-- git push
+-- git commit
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/824c5387-ce68-43b8-806f-59af02359e54)
