@@ -39,10 +39,20 @@ Welcome to the 7376212AD166 wiki!
 
 -- the size it too big. so make it old and create new docker with necessary information
 -- docker build -t 7376212ad166 .
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/2a2fc33a-e99c-4bd2-84a0-6084c2e81bea)
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/c702cdf1-8e47-4381-a310-f220b99668b5)
 
 -- size comparision "docker images"
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/bbdce492-eac3-4ebd-9424-3fd0618da4f5)
+
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/ecd45bdd-5ac5-4f97-942c-028996272e63)
+
 -- Login to docker. i already signed in so it shows login successful
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/7359430b-d1e9-42f0-b095-df27a91fd81b)
+
 -- Creating multistage "docker tag 7376212ad166-multistas murshitha/golang"
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/70f58538-08d7-42ef-b701-66d18fafa688)
+
 -- docker tag 7376212ad166 murshitha/golang
 -- pusing into docker "docker push murshitha/golang"
 
