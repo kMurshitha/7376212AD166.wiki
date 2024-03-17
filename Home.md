@@ -57,6 +57,8 @@ Welcome to the 7376212AD166 wiki!
 ![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/bd7a19ee-50ea-410b-8929-ab22d553f964)
 
 -- pusing into docker "docker push murshitha/golang"
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/369e74d6-a36e-41b6-9025-18a75c9b873d)
+
 
 11) Push into git
 -- init git
