@@ -80,4 +80,13 @@ Welcome to the 7376212AD166 wiki!
 -->Write the main program (main.go)
 -->Install the external module
 -->Test the program
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/9b0adce2-e898-4bcc-99ea-512e8c5058d5)
+
 ![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/75c286dc-8fe0-4260-8d2e-b93f00a44dd6)
+
+14)[Go] Create the programs for Loops/Iterations/Flow Control
+-->Create a directory named as goTask3
+-->Create a file named main.go
+-->Write the main code in main.go.
+-->Write a loop program which will print all the characters in my name one by one
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/8b15c41a-016e-43ad-8b96-ed7df88edbd2)
