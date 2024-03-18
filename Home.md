@@ -90,3 +90,9 @@ Welcome to the 7376212AD166 wiki!
 -->Write the main code in main.go.
 -->Write a loop program which will print all the characters in my name one by one
 ![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/8b15c41a-016e-43ad-8b96-ed7df88edbd2)
+
+15)[Go] Create the program for Hello-World in Golang
+-->Create a directory named as go
+-->Create a file named hello.go
+-->Write the hello world code in main.go.
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/157923f9-d762-4227-ab97-836ee10fd0d5)
