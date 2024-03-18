@@ -74,3 +74,10 @@ Welcome to the 7376212AD166 wiki!
 -->Created  main module on main.go 
 -->Called the module1.go from main.go
 ![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/c3ee09ad-d3de-4930-b915-ca7231113ca1)
+
+13) [Go] Create the program for accessing the external module and upload it
+-->Create a Go module
+-->Write the main program (main.go)
+-->Install the external module
+-->Test the program
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/75c286dc-8fe0-4260-8d2e-b93f00a44dd6)
