@@ -68,3 +68,9 @@ Welcome to the 7376212AD166 wiki!
 -- git push
 -- git commit
 ![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/824c5387-ce68-43b8-806f-59af02359e54)
+
+12)[Go] Create a module & Call your code from another module
+-->Created a module called module1.go on module1 repository
+-->Created  main module on main.go 
+-->Called the module1.go from main.go
+![image](https://github.com/kMurshitha/7376212AD166/assets/95700042/c3ee09ad-d3de-4930-b915-ca7231113ca1)
